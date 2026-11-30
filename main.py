@@ -528,7 +528,7 @@ async def make_card(state, sender):
                 "id": media_id,
                 "caption": (
                     f"💛 From {state['sender_name']}, "
-                    f"to {state['recipient_name']}—"
+                    f"to {state['recipient_name']}"
                     "a little New Year happiness to share!\n\n"
                     "Forward this card to your loved one.\n\n"
                     "Want to send a wish back or make another? "
